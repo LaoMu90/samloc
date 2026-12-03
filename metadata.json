@@ -1,0 +1,6 @@
+{
+  "name": "Sâm Lốc Hoàng Gia",
+  "description": "Game đánh bài Sâm Lốc trực tuyến nhiều người chơi với đồ họa sang trọng, tùy chọn phòng cược bảo mật, bảng xếp hạng số ván thắng, duyệt cấp chip chủ phòng và lịch sử kiểm chứng SHA-256 minh bạch.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
